@@ -1,0 +1,45 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  background-color: black;
+}
+.whatsappimage{
+width: 700px;
+animation: contact 5s  infinite;
+}
+@keyframes contact{
+from{
+  width: 700px;
+  opacity: 0;
+}
+to{
+  width: 500px;
+  opacity: 1;
+}
+
+}
+.contactone{
+  
+  display: inline-block;
+}
+.whatsapptitle{
+  color:white;
+  margin-left: 170px;
+}
+.contactinfo{
+  color: white;
+  width: 400px;
+  text-align: center;
+  margin-left: 50px;
+}
+.WHATSAPP{
+  border-style: solid;
+  display: flex;
+  
+  margin-left: 50px;
+  border-radius: 4px;
+  border-color: brown;
+  
+}

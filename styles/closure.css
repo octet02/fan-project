@@ -1,0 +1,50 @@
+.menu{
+  color: blanchedalmond;
+}
+.closure{
+  background-color: lightblue;
+  display: flex;
+  
+  
+}
+.closeone{
+  background-color: lightpink;
+  display: flex;
+}
+.closetwo{
+  background-color: aqua;
+  display: flex;
+}
+.close{
+  background-color: bisque;
+}
+.closureno{
+  background-color: beige;
+}
+.parthree{
+  background-color: black;
+  padding-top: 30px;
+  padding-bottom: 20px;
+  padding-left: 80px;
+  padding-right: 80px;
+  height: 500px;
+}
+.titleclose{
+   color: brown ;
+      
+      font-size: 50px;
+      display: inline-block;
+      margin-bottom: 0px;
+      margin-top: 0px;
+}
+.titleclosetwo{
+  background-color: lightblue;
+  
+}
+.icons{
+  width: 50px;
+}
+h2{
+  font-family: Special Gothic Expanded One, Arial, Helvetica, sans-serif;
+  letter-spacing: 2px;
+}
